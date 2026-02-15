@@ -1,0 +1,67 @@
+/* App-specific styles */
+
+/* Smooth scrolling for the entire page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure full-width sections */
+section {
+  width: 100%;
+}
+
+/* Custom button hover effects */
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* Card hover transitions */
+.card-luxury {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Image loading placeholder */
+img {
+  background: linear-gradient(135deg, #F3B9B6 0%, #F6EACB 100%);
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #EF4B23;
+  outline-offset: 2px;
+}
+
+/* Prevent text selection on decorative elements */
+.grain-overlay,
+.floating-heart {
+  user-select: none;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: clamp(28px, 8vw, 44px) !important;
+  }
+  
+  .card-luxury {
+    border-radius: 24px;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+}
